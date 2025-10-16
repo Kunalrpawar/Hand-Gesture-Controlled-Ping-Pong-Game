@@ -48,7 +48,7 @@ class HandPongGame:
     def setup_ui(self):
         """Setup the Tkinter UI"""
         self.root = tk.Tk()
-        self.root.title("🏓 Hand Pong Game (Python Desktop App)")
+        self.root.title(" Hand Pong Game (Python Desktop App)")
         self.root.configure(bg='#1e293b')
         self.root.geometry("850x750")
         self.root.resizable(False, False)
@@ -69,7 +69,7 @@ class HandPongGame:
         
         title = tk.Label(
             title_frame,
-            text="🏓 HAND PONG GAME (Python Desktop)",
+            text=" HAND PONG GAME (Python Desktop)",
             font=('Arial', 20, 'bold'),
             fg='white',
             bg='#1e293b'
@@ -93,7 +93,7 @@ class HandPongGame:
         # Left hand status
         self.left_hand_status = tk.Label(
             status_frame,
-            text="👈 Left Hand: ❌",
+            text=" Left Hand: ",
             font=('Arial', 11, 'bold'),
             fg='#ef4444',
             bg='#374151'
@@ -103,7 +103,7 @@ class HandPongGame:
         # Right hand status
         self.right_hand_status = tk.Label(
             status_frame,
-            text="👉 Right Hand: ❌",
+            text=" Right Hand: ",
             font=('Arial', 11, 'bold'),
             fg='#ef4444',
             bg='#374151'
@@ -140,7 +140,7 @@ class HandPongGame:
         
         instructions = tk.Label(
             instructions_frame,
-            text="🎮 CONTROLS: Left Hand = Left Paddle | Right Hand = Right Paddle | Move hands UP/DOWN to control paddles",
+            text=" CONTROLS: Left Hand = Left Paddle | Right Hand = Right Paddle | Move hands UP/DOWN to control paddles",
             font=('Arial', 10, 'bold'),
             fg='white',
             bg='#374151'
@@ -157,7 +157,7 @@ class HandPongGame:
         
         camera_title = tk.Label(
             camera_container,
-            text="📹 LIVE CAMERA FEED",
+            text=" LIVE CAMERA FEED",
             font=('Arial', 12, 'bold'),
             fg='white',
             bg='#374151'
@@ -166,7 +166,7 @@ class HandPongGame:
         
         self.camera_preview = tk.Label(
             camera_container,
-            text="📷 Camera is OFF\n\n🎮 Click START GAME\nto turn on camera\n\n✋ Show both hands\nfor best control",
+            text="📷 Camera is OFF\n\n🎮 Click START GAME\nto turn on camera\n\n Show both hands\nfor best control",
             width=30,
             height=12,
             bg='#1f2937',
@@ -183,7 +183,7 @@ class HandPongGame:
         # START/STOP button
         self.start_stop_button = tk.Button(
             button_container,
-            text="🎮 START GAME\n📹 Turn ON Camera\n✋ Enable Hand Control",
+            text="🎮 START GAME\n📹 Turn ON Camera\n Enable Hand Control",
             font=('Arial', 14, 'bold'),
             bg='#22c55e',
             fg='white',
@@ -211,7 +211,7 @@ class HandPongGame:
         # Quit button
         quit_btn = tk.Button(
             button_container,
-            text="❌ QUIT GAME",
+            text=" QUIT GAME",
             font=('Arial', 11, 'bold'),
             bg='#ef4444',
             fg='white',
@@ -233,19 +233,19 @@ class HandPongGame:
     def show_welcome(self):
         """Show welcome message"""
         messagebox.showinfo(
-            "🎮 Welcome to Hand Pong!",
-            "🏓 HAND PONG GAME\n\n"
-            "🖥️ This is a Python Desktop Application\n"
+            " Welcome to Hand Pong!",
+            " HAND PONG GAME\n\n"
+            " This is a Python Desktop Application\n"
             "(Not a web browser game)\n\n"
-            "🎮 HOW TO PLAY:\n"
-            "1️⃣ Click 'START GAME' button\n"
-            "2️⃣ Allow camera access\n"
-            "3️⃣ Show your hands to the camera\n"
-            "4️⃣ Move hands UP/DOWN to control paddles\n\n"
-            "🎯 CONTROL MODES:\n"
+            " HOW TO PLAY:\n"
+            "1️ Click 'START GAME' button\n"
+            "2️ Allow camera access\n"
+            "3️ Show your hands to the camera\n"
+            "4️ Move hands UP/DOWN to control paddles\n\n"
+            " CONTROL MODES:\n"
             "• 1 Hand: You control left paddle vs AI\n"
             "• 2 Hands: Left hand = left paddle, Right hand = right paddle\n\n"
-            "Ready to play? 🚀"
+            "Ready to play? "
         )
         
     def toggle_game(self):
@@ -257,16 +257,16 @@ class HandPongGame:
             
     def start_game(self):
         """Start the game and camera"""
-        print("🎮 Starting Hand Pong Game...")
+        print(" Starting Hand Pong Game...")
         
         try:
             # Initialize camera
-            print("📹 Initializing camera...")
+            print(" Initializing camera...")
             self.cap = cv2.VideoCapture(0)
             
             if not self.cap.isOpened():
                 messagebox.showerror(
-                    "❌ Camera Error", 
+                    " Camera Error", 
                     "Cannot access camera!\n\n"
                     "Troubleshooting:\n"
                     "• Make sure camera is connected\n"
@@ -287,29 +287,29 @@ class HandPongGame:
             
             # Update UI
             self.start_stop_button.config(
-                text="🛑 STOP GAME\n📹 Turn OFF Camera\n⏹️ Stop Hand Control",
+                text="🛑 STOP GAME\n Turn OFF Camera\n⏹️ Stop Hand Control",
                 bg='#ef4444',
                 activebackground='#dc2626'
             )
             
             self.camera_status.config(
-                text="📹 Camera: ON ✅",
+                text="📹 Camera: ON ",
                 fg='#22c55e'
             )
             
             # Start game loop
             self.game_loop()
             
-            print("✅ Game started successfully!")
-            print("✋ Show your hands to the camera to control the paddles!")
+            print(" Game started successfully!")
+            print(" Show your hands to the camera to control the paddles!")
             
         except Exception as e:
-            print(f"❌ Error starting game: {e}")
+            print(f" Error starting game: {e}")
             messagebox.showerror("Error", f"Failed to start game:\n{str(e)}")
             
     def stop_game(self):
         """Stop the game and camera"""
-        print("🛑 Stopping game...")
+        print(" Stopping game...")
         
         self.game_running = False
         
@@ -320,35 +320,35 @@ class HandPongGame:
             
         # Update UI
         self.start_stop_button.config(
-            text="🎮 START GAME\n📹 Turn ON Camera\n✋ Enable Hand Control",
+            text=" START GAME\n📹 Turn ON Camera\n Enable Hand Control",
             bg='#22c55e',
             activebackground='#16a34a'
         )
         
         self.camera_status.config(
-            text="📹 Camera: OFF",
+            text=" Camera: OFF",
             fg='#ef4444'
         )
         
         self.left_hand_status.config(
-            text="👈 Left Hand: ❌",
+            text=" Left Hand: ",
             fg='#ef4444'
         )
         
         self.right_hand_status.config(
-            text="👉 Right Hand: ❌",
+            text=" Right Hand: ",
             fg='#ef4444'
         )
         
         # Clear camera preview
         self.camera_preview.config(
-            text="📷 Camera is OFF\n\n🎮 Click START GAME\nto turn on camera\n\n✋ Show both hands\nfor best control",
+            text=" Camera is OFF\n\n Click START GAME\nto turn on camera\n\n Show both hands\nfor best control",
             image=''
         )
         
         self.left_hand_detected = False
         self.right_hand_detected = False
-        print("✅ Game stopped!")
+        print(" Game stopped!")
         
     def reset_game(self):
         """Reset game state"""
@@ -374,7 +374,7 @@ class HandPongGame:
             self.update_display()
             
         except Exception as e:
-            print(f"⚠️ Game loop error: {e}")
+            print(f" Game loop error: {e}")
             
         # Continue loop at 60 FPS
         self.root.after(16, self.game_loop)
@@ -386,7 +386,7 @@ class HandPongGame:
             
         ret, frame = self.cap.read()
         if not ret:
-            print("⚠️ Failed to read camera frame")
+            print(" Failed to read camera frame")
             return
             
         # Flip for mirror effect
@@ -404,7 +404,7 @@ class HandPongGame:
         self.right_hand_detected = False
         
         if results.multi_hand_landmarks and results.multi_handedness:
-            print(f"🖐️ Detected {len(results.multi_hand_landmarks)} hand(s)")
+            print(f" Detected {len(results.multi_hand_landmarks)} hand(s)")
             
             for i, (landmarks, handedness) in enumerate(zip(results.multi_hand_landmarks, results.multi_handedness)):
                 # Determine if it's left or right hand
@@ -427,13 +427,13 @@ class HandPongGame:
                     self.right_hand_detected = True
                     # Smooth movement for right paddle
                     self.paddle2['y'] = int(self.paddle2['y'] * 0.7 + target_y * 0.3)
-                    print(f"👉 Right hand detected at y={int(hand_y)}")
+                    print(f" Right hand detected at y={int(hand_y)}")
                     
                 elif hand_label == "Right":  # User's right hand (appears on left side of mirrored image)
                     self.left_hand_detected = True
                     # Smooth movement for left paddle
                     self.paddle1['y'] = int(self.paddle1['y'] * 0.7 + target_y * 0.3)
-                    print(f"👈 Left hand detected at y={int(hand_y)}")
+                    print(f" Left hand detected at y={int(hand_y)}")
                 
                 # Draw hand landmarks on frame
                 self.mp_draw.draw_landmarks(frame, landmarks, self.mp_hands.HAND_CONNECTIONS)
@@ -525,23 +525,23 @@ class HandPongGame:
         # Update hand status
         if self.left_hand_detected:
             self.left_hand_status.config(
-                text="👈 Left Hand: ✅",
+                text=" Left Hand: ",
                 fg='#22c55e'
             )
         else:
             self.left_hand_status.config(
-                text="👈 Left Hand: ❌",
+                text=" Left Hand: ",
                 fg='#ef4444'
             )
             
         if self.right_hand_detected:
             self.right_hand_status.config(
-                text="👉 Right Hand: ✅",
+                text=" Right Hand: ",
                 fg='#22c55e'
             )
         else:
             self.right_hand_status.config(
-                text="👉 Right Hand: ❌",
+                text=" Right Hand: ",
                 fg='#ef4444'
             )
             
@@ -595,7 +595,7 @@ class HandPongGame:
         
     def quit_game(self):
         """Quit the application"""
-        print("👋 Quitting Hand Pong Game...")
+        print(" Quitting Hand Pong Game...")
         if self.game_running:
             self.stop_game()
         if self.cap:
@@ -607,19 +607,19 @@ class HandPongGame:
     def run(self):
         """Run the game"""
         self.root.protocol("WM_DELETE_WINDOW", self.quit_game)
-        print("🏓 Hand Pong Game is ready!")
-        print("🖥️ This is a Python Desktop Application")
-        print("👀 Look for the game window with the START GAME button!")
+        print(" Hand Pong Game is ready!")
+        print(" This is a Python Desktop Application")
+        print(" Look for the game window with the START GAME button!")
         self.root.mainloop()
 
 if __name__ == "__main__":
     try:
-        print("🚀 Launching Hand Pong Game...")
-        print("🖥️ This runs as a Python Desktop Application (not in browser)")
+        print(" Launching Hand Pong Game...")
+        print(" This runs as a Python Desktop Application (not in browser)")
         game = HandPongGame()
         game.run()
     except Exception as e:
-        print(f"❌ Error: {e}")
-        print("\n🔧 Make sure you have installed:")
+        print(f" Error: {e}")
+        print("\n Make sure you have installed:")
         print("pip install opencv-python mediapipe pillow numpy")
         input("Press Enter to exit...")
