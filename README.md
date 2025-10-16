@@ -1,4 +1,4 @@
-# 🏓 Hand Pong Game
+#  Hand Pong Game
 
 A real-time hand-controlled Pong game built with Python, OpenCV, and MediaPipe. Control the paddles using your hand movements detected through your webcam!
 
@@ -6,7 +6,7 @@ A real-time hand-controlled Pong game built with Python, OpenCV, and MediaPipe. 
 
 
 
-## 🎮 Features
+## Features
 
 - **Real-time Hand Tracking**: Uses MediaPipe for accurate hand detection
 - **Dual Hand Control**: Control both paddles with left and right hands
@@ -19,7 +19,7 @@ A real-time hand-controlled Pong game built with Python, OpenCV, and MediaPipe. 
 
 
 
-## 📋 Requirements
+##  Requirements
 
 - Python 3.7 or higher
 - Webcam/Camera
@@ -28,7 +28,7 @@ A real-time hand-controlled Pong game built with Python, OpenCV, and MediaPipe. 
 
 
 
-## 🚀 Installation
+##  Installation
 
 ### Method 1: Quick Install (Recommended)
 
@@ -81,7 +81,7 @@ A real-time hand-controlled Pong game built with Python, OpenCV, and MediaPipe. 
    python hand.py
    \`\`\`
 
-## 🎮 How to Play
+##  How to Play
 
 ### Getting Started
 1. **Launch the game** by running \`python hand_pong_improved.py\`
@@ -95,51 +95,7 @@ A real-time hand-controlled Pong game built with Python, OpenCV, and MediaPipe. 
 - **Right Hand**: Controls the right paddle (move up/down)
 - **No Hands**: AI automatically takes control of uncontrolled paddles
 
-### Tips for Best Performance
-- **Good Lighting**: Ensure you have adequate lighting
-- **Clear Background**: Plain backgrounds work better for hand detection
-- **Hand Position**: Keep hands clearly visible to the camera
-- **Distance**: Stay about 2-3 feet from the camera
-- **Movement**: Move hands smoothly up and down
 
-## 🖥️ System Requirements
-
-### Minimum Requirements
-- **OS**: Windows 7+, macOS 10.12+, or Linux
-- **Python**: 3.7+
-- **RAM**: 4GB
-- **Camera**: Any USB webcam or built-in camera
-- **CPU**: Dual-core processor
-
-
-
-## 🔧 Troubleshooting
-
-### Camera Issues
-**Problem**: Camera not working or "Camera Error" message
-**Solutions**:
-- Ensure no other applications are using the camera
-- Check camera permissions in system settings
-- Try unplugging and reconnecting USB cameras
-- Restart the application
-- Run as administrator (Windows)
-
-### Hand Detection Issues
-**Problem**: Hands not being detected properly
-**Solutions**:
-- Improve lighting conditions
-- Use a plain background
-- Keep hands clearly visible and unobstructed
-- Ensure hands are within camera frame
-- Clean camera lens
-
-### Performance Issues
-**Problem**: Game running slowly or lagging
-**Solutions**:
-- Close other resource-intensive applications
-- Ensure good lighting to reduce processing load
-- Lower camera resolution in code if needed
-- Check if your system meets minimum requirements
 
 ### Installation Issues
 **Problem**: Package installation failures
@@ -148,15 +104,6 @@ A real-time hand-controlled Pong game built with Python, OpenCV, and MediaPipe. 
 # Try upgrading pip first
 python -m pip install --upgrade pip
 
-# Install packages individually
-pip install opencv-python
-pip install mediapipe
-pip install pillow
-pip install numpy
-
-# For Windows users with permission issues
-pip install --user opencv-python mediapipe pillow numpy
-\`\`\`
 
 
 
